@@ -13,9 +13,9 @@ function sawblades:new(x, y, radius)
     obj.x = x
     obj.y = y
     obj.radius = radius
-    obj.maxLeniency = 75
+    obj.maxLeniency = 150
     obj.leniency = obj.maxLeniency
-    obj.baseLerp = 0.0075
+    obj.baseLerp = 0.0015
     obj.color = {
         r = 0.8,
         g = 0.3,
@@ -55,7 +55,7 @@ function sawblades:rgbLerp(r, g, b, a)
     self.color.r = lib.lerp(self.color.r, self.color.r + r, 0.15)
     self.color.g = lib.lerp(self.color.g, self.color.g + g, 0.15)
     self.color.b = lib.lerp(self.color.b, self.color.b + b, 0.15)
-    self.color.a = lib.clamp(lib.lerp(self.color.a, self.color.a + a, 0.15), 0.10, 0.35)
+    self.color.a = lib.clamp(lib.lerp(self.color.a, self.color.a + a, 0.15), 0.10, 0.55)
 end
 
 return sawblades

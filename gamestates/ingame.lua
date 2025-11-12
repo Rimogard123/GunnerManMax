@@ -23,7 +23,7 @@ local spawningenemies = false
 local playerObj = nil
 local maxDeathDuration = 90
 local deathDuration = maxDeathDuration
-local afkTimer = 120
+local afkTimer = 210
 local afkRadius = 500
 local afkPoint
 local maxSawblades = 1
@@ -44,7 +44,7 @@ function inGame.update(dt)
 
     if time.time % 250 == 0 then
         for i, v in pairs(sawblades.active) do
-            v.baseLerp = lib.clamp(v.baseLerp + 0.0045, 0, 0.15)
+            v.baseLerp = lib.clamp(v.baseLerp + 0.00075, 0, 0.08)
             v.radius = lib.clamp(v.radius + 15, 0, 1350)
         end
         diffConfig.config.maxEnemies = diffConfig.config.maxEnemies * 1.2
